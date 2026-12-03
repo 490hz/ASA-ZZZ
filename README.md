@@ -59,6 +59,8 @@
 
 ### Operation Bagel
   - Container ESP
+    - Container
+    - Loot
   - Container Vacuum
   - Instant Open
   - Search Speed
@@ -78,10 +80,11 @@
 - FPS Indicator
 - FPS Unlocker
 - Free Camera
+- Custom Graphics
 - Status Bar
 - Hide UI
 - Peeking
-- Uid Changer
+- UID Changer
 
 ### Misc
 - Custom Menu Font
