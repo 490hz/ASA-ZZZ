@@ -55,6 +55,7 @@
 - Instant Win
 - Mob Vacuum
 - Chest Vacuum
+- Instant Daily
 
 ### Operation Bagel
   - Container ESP
@@ -71,13 +72,14 @@
 ### Visuals
 - ESP
    - Chest
-- Skin Unlocker
+- Skin Changer
+- Wallpaper Unlock
 - Fov Changer
 - FPS Indicator
 - FPS Unlocker
 - Free Camera
 - Status Bar
-- Hide Ui
+- Hide UI
 - Peeking
 - Uid Changer
 
