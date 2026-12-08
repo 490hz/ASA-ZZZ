@@ -64,6 +64,9 @@
   - Container Vacuum
   - Instant Open
   - Search Speed
+  - Auto Collect
+    - Without Open
+    - Item Filter
 ### Mini Games
 - Bizarre Brigade
   - God Mode
@@ -90,7 +93,7 @@
 - Custom Menu Font
 - Language
 
-### DX11/DX12/FRAME GENERATION SUPPORTS
+### DX11 SUPPORT ONLY
 
 ---
 
