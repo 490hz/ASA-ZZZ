@@ -93,7 +93,7 @@
 - Custom Menu Font
 - Language
 
-### DX11 SUPPORT ONLY
+### DX11/DX12/FRAME GENERATION SUPPORT
 
 ---
 
